@@ -1,0 +1,8 @@
+product_id,product_name,segment,uom,avg_price_usd
+PR01,Crude Oil,Upstream,barrel,78.5
+PR02,Natural Gas,Upstream,mcf,3.2
+PR03,Gasoline,Downstream,barrel,105.0
+PR04,Diesel,Downstream,barrel,112.0
+PR05,Jet Fuel,Downstream,barrel,118.0
+PR06,Petrochemicals,Downstream,barrel,135.0
+PR07,LNG,Midstream,mmbtu,12.4
